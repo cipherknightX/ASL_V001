@@ -12,7 +12,7 @@ It lets you **train hand gestures on the fly**, recognize them live, and turn th
 - Smart word autocomplete (TAB to complete)
 - Fully offline (no internet, no GPU needed)
 
-## 🛠️ Tech Stack
+##  Tech Stack
 - Python  
 - OpenCV  
 - MediaPipe  
@@ -27,7 +27,7 @@ It lets you **train hand gestures on the fly**, recognize them live, and turn th
 
 ---
 
-## 🎮 Controls
+## Controls
 
 - **L** – Learning mode  
 - **P** – Prediction mode  
@@ -38,6 +38,6 @@ It lets you **train hand gestures on the fly**, recognize them live, and turn th
 - **Enter** – Print sentence to console  
 - **Q** – Quit
 - 
-## 📦 Setup
+##  Setup
 pip install opencv-python mediapipe numpy
 python main.py
