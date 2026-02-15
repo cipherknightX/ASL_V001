@@ -37,7 +37,6 @@ It lets you **train hand gestures on the fly**, recognize them live, and turn th
 - **TAB** – Autocomplete word  
 - **Enter** – Print sentence to console  
 - **Q** – Quit
-- 
 ##  Setup
 pip install opencv-python mediapipe numpy
 python main.py
